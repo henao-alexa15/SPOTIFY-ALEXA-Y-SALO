@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAK Music</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h1><span class="heart">♥</span>RAK</h1>
+        </div>
+        <div class="playlist">
+            <h2>Playlist</h2>
+            <div id="song-list">
+                <!-- Las canciones se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <main class="player">
+            <div class="album-art">
+                <!-- La carátula del álbum irá aquí -->
+            </div>
+            <div class="song-details">
+                <h3 id="song-title">Título de la canción</h3>
+                <p id="song-artist">Artista</p>
+            </div>
+            <div class="controls">
+                <button id="prev-btn">⏮</button>
+                <button id="play-pause-btn">▶</button>
+                <button id="next-btn">⏭</button>
+            </div>
+            <div class="progress-bar">
+                <input type="range" id="progress" value="0">
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
